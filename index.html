@@ -9,44 +9,73 @@ body{background:#f4f0e9;color:#1c1b19;font:300 17px/1.7 X,sans-serif}
 header{min-height:92vh;display:flex;flex-direction:column;justify-content:flex-end;padding:6vw;color:#fff;background:linear-gradient(transparent 45%,rgba(0,0,0,.8)),url(img/couverture.jpg) center/cover}
 h1,h2{font-family:T,serif;font-weight:300;line-height:1.1}h1{font-size:clamp(48px,8vw,104px)}
 nav{display:flex;gap:28px;flex-wrap:wrap;margin-top:18px}a{color:inherit;text-underline-offset:4px}nav a{text-decoration:none;text-transform:uppercase;letter-spacing:.18em;font-size:13px}
-.intro{max-width:640px;margin:96px auto;padding:0 24px;text-align:center}
-section{max-width:1300px;margin:0 auto 96px;padding:0 24px}h2{font-size:52px}section p{color:#77726a;margin-bottom:28px}
-.grille{columns:3 300px;column-gap:10px}button{display:block;width:100%;border:0;background:none;padding:0;margin-bottom:10px;cursor:zoom-in;break-inside:avoid}
+.lettre{display:grid;grid-template-columns:5fr 7fr;gap:64px;max-width:1300px;margin:72px auto;padding:0 24px}.lettre>img{height:100%;object-fit:cover}.lettre h2{margin-bottom:24px}.lettre p{margin-bottom:14px}.signature{font:36px T,serif}
+.offres{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;max-width:1300px;margin:0 auto 80px;padding:0 24px}.offres div{border-top:1px solid #a8743f;padding-top:18px}h3{font:300 28px T,serif}
+@media(max-width:800px){.lettre,.offres{grid-template-columns:1fr}.lettre>img{height:380px;width:100%}button{flex-basis:calc(var(--r)*140px)}}
+section{max-width:1300px;margin:0 auto 72px;padding:0 24px}h2{font-size:52px}section p{color:#77726a;margin-bottom:28px}
+.grille{display:flex;flex-wrap:wrap;gap:8px}button{flex:var(--r) 1 calc(var(--r)*260px);border:0;background:none;padding:0;cursor:zoom-in}
 img{display:block;width:100%;height:auto}
 dialog{margin:auto;border:0;background:none;max-width:96vw;max-height:96vh;cursor:zoom-out}dialog::backdrop{background:rgba(10,10,10,.93)}dialog img{width:auto;max-width:96vw;max-height:94vh}
 footer{text-align:center;padding:64px 24px;background:#1c1b19;color:#f4f0e9}footer h2{margin-bottom:12px}
 </style></head><body>
-<header><h1>Arthur Hall</h1><p>Photographe de voyage</p><nav><a href="#nature">Nature</a><a href="#animaux">Animaux</a><a href="#ambiance">Ambiance</a><a href="#contact">Contact</a></nav></header>
-<p class="intro">Passionné de voyage et de photographie, je raconte les paysages, les rencontres et les moments partagés. Disponible pour des reportages en voyage et à bord, ainsi que pour vos évènements.</p>
+<header><h1>Arthur Hall</h1><p>Photographe de voyage</p><nav><a href="#nature">Nature</a><a href="#animaux">Animaux</a><a href="#ambiance">Ambiance</a><a href="#evenements">Évènements</a><a href="#contact">Contact</a></nav></header>
+<article class="lettre"><img src="img/lettre.jpg" alt="Montgolfière au-dessus d’un désert au lever du jour"><div>
+<h2>Raconter vos voyages en images</h2>
+<p>Bonjour,</p>
+<p>Je m’appelle Arthur Hall. Après avoir travaillé dans la tech comme développeur web, j’ai quitté mon entreprise pour me consacrer à ce qui me passionne depuis plusieurs années : le voyage et la photographie.</p>
+<p>Ce que je cherche dans une image, c’est le moment juste : une lumière sur un paysage, l’attente qui précède le geste d’un animal, l’atmosphère d’un lieu à une heure précise, un échange sincère entre deux personnes.</p>
+<p>J’ai également couvert en tant que photographe trois évènements professionnels de mon ancienne entreprise, CoachHub : prises de parole, moments informels, portraits sur le vif. J’aime travailler avec discrétion, au plus près des gens sans interrompre ce qu’ils vivent.</p>
+<p>Je souhaite aujourd’hui mettre ce regard au service de compagnies de croisière, d’agences de voyages et d’organisateurs d’évènements, en mission ou en CDD. Je serais heureux d’échanger avec vous sur vos besoins.</p>
+<p class="signature">Arthur Hall</p></div></article>
+<div class="offres">
+<div><h3>À bord et aux escales</h3><p>La vie à bord, les excursions et les moments partagés par vos voyageurs.</p></div>
+<div><h3>Destinations</h3><p>Paysages, faune et ambiances pour donner envie de partir.</p></div>
+<div><h3>Évènements</h3><p>Conférences, soirées et rencontres, sur la scène comme en coulisses.</p></div>
+</div>
 <main>
 <section id="nature"><h2>Nature</h2><p>Paysages et lumières du monde.</p><div class="grille">
-<button><img src="img/nature-01.jpg" width="1600" height="1038" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
-<button><img src="img/nature-02.jpg" width="1067" height="1600" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
-<button><img src="img/nature-03.jpg" width="1080" height="1440" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
-<button><img src="img/nature-04.jpg" width="1440" height="1080" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
-<button><img src="img/nature-05.jpg" width="1440" height="1080" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
-<button><img src="img/nature-06.jpg" width="1080" height="1440" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
-<button><img src="img/nature-07.jpg" width="1080" height="1440" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
+<button style="--r:1.541"><img src="img/nature-01.jpg" width="1600" height="1038" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/nature-02.jpg" width="1067" height="1600" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
+<button style="--r:0.750"><img src="img/nature-03.jpg" width="1080" height="1440" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
+<button style="--r:1.333"><img src="img/nature-04.jpg" width="1440" height="1080" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
+<button style="--r:1.333"><img src="img/nature-05.jpg" width="1440" height="1080" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
+<button style="--r:0.750"><img src="img/nature-06.jpg" width="1080" height="1440" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
+<button style="--r:0.750"><img src="img/nature-07.jpg" width="1080" height="1440" loading="lazy" alt="Nature, photographie d’Arthur Hall"></button>
 </div></section>
 <section id="animaux"><h2>Animaux</h2><p>La patience de l'instant juste.</p><div class="grille">
-<button><img src="img/animaux-08.jpg" width="1600" height="1067" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
-<button><img src="img/animaux-09.jpg" width="1600" height="1067" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
-<button><img src="img/animaux-10.jpg" width="1600" height="900" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
-<button><img src="img/animaux-11.jpg" width="1600" height="900" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
-<button><img src="img/animaux-12.jpg" width="1067" height="1600" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
-<button><img src="img/animaux-13.jpg" width="1080" height="1350" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
-<button><img src="img/animaux-14.jpg" width="1067" height="1600" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
-<button><img src="img/animaux-15.jpg" width="1440" height="1080" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
-<button><img src="img/animaux-16.jpg" width="972" height="1600" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
+<button style="--r:1.500"><img src="img/animaux-08.jpg" width="1600" height="1067" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
+<button style="--r:1.500"><img src="img/animaux-09.jpg" width="1600" height="1067" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
+<button style="--r:1.778"><img src="img/animaux-10.jpg" width="1600" height="900" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
+<button style="--r:1.778"><img src="img/animaux-11.jpg" width="1600" height="900" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/animaux-12.jpg" width="1067" height="1600" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
+<button style="--r:0.800"><img src="img/animaux-13.jpg" width="1080" height="1350" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/animaux-14.jpg" width="1067" height="1600" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
+<button style="--r:1.333"><img src="img/animaux-15.jpg" width="1440" height="1080" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
+<button style="--r:0.608"><img src="img/animaux-16.jpg" width="972" height="1600" loading="lazy" alt="Animaux, photographie d’Arthur Hall"></button>
 </div></section>
 <section id="ambiance"><h2>Ambiance</h2><p>L'atmosphère d'un lieu, d'une heure.</p><div class="grille">
-<button><img src="img/ambiance-17.jpg" width="1067" height="1600" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
-<button><img src="img/ambiance-18.jpg" width="1393" height="1080" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
-<button><img src="img/ambiance-19.jpg" width="1080" height="1440" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
-<button><img src="img/ambiance-20.jpg" width="1080" height="1440" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
-<button><img src="img/ambiance-21.jpg" width="1480" height="1080" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
-<button><img src="img/ambiance-22.jpg" width="1080" height="1440" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
-<button><img src="img/ambiance-23.jpg" width="1080" height="1440" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/ambiance-17.jpg" width="1067" height="1600" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
+<button style="--r:1.290"><img src="img/ambiance-18.jpg" width="1393" height="1080" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
+<button style="--r:0.750"><img src="img/ambiance-19.jpg" width="1080" height="1440" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
+<button style="--r:0.750"><img src="img/ambiance-20.jpg" width="1080" height="1440" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
+<button style="--r:1.370"><img src="img/ambiance-21.jpg" width="1480" height="1080" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
+<button style="--r:0.750"><img src="img/ambiance-22.jpg" width="1080" height="1440" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
+<button style="--r:0.750"><img src="img/ambiance-23.jpg" width="1080" height="1440" loading="lazy" alt="Ambiance, photographie d’Arthur Hall"></button>
+</div></section>
+<section id="evenements"><h2>Évènements CoachHub</h2><p>Scène, échanges et coulisses : trois évènements couverts pour mon ancienne entreprise.</p><div class="grille">
+<button style="--r:0.667"><img src="img/evenements-24.jpg" width="1067" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/evenements-25.jpg" width="1067" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/evenements-26.jpg" width="1067" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/evenements-27.jpg" width="1068" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/evenements-28.jpg" width="1068" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/evenements-29.jpg" width="1068" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/evenements-30.jpg" width="1068" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/evenements-31.jpg" width="1068" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:0.617"><img src="img/evenements-32.jpg" width="987" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:1.543"><img src="img/evenements-33.jpg" width="1600" height="1037" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:1.615"><img src="img/evenements-34.jpg" width="1600" height="991" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:1.500"><img src="img/evenements-35.jpg" width="1600" height="1067" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
+<button style="--r:0.667"><img src="img/evenements-36.jpg" width="1067" height="1600" loading="lazy" alt="Evènements CoachHub, photographie d’Arthur Hall"></button>
 </div></section>
 </main>
 <footer id="contact"><h2>Et si nous partions ?</h2><p><a href="https://arthurhall.picfair.com/">arthurhall.picfair.com</a></p></footer>
